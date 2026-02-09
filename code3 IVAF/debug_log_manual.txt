@@ -1,0 +1,95 @@
+Script starting...
+numpy imported
+pandas imported
+tensorflow imported
+Loading data...
+Data loaded. Shape: (400, 5), (400, 1000)
+Data processed
+
+--- Training Model with Monotonic Loss ---
+Script starting...
+numpy imported
+pandas imported
+tensorflow imported
+Loading data...
+Script starting...
+numpy imported
+Data loaded. Shape: (400, 5), (400, 1000)
+pandas imported
+Data processed
+
+--- Training Model with Monotonic Loss ---
+tensorflow imported
+Loading data...
+Data loaded. Shape: (400, 5), (400, 1000)
+Data processed
+
+--- Training Model with Monotonic Loss ---
+Training finished.
+
+--- Evaluation ---
+New Model MSE: 3.519570e-06
+New Model MAE: 1.153962e-03
+Comparing results...
+Comparison written to comparison_output.txt
+Training finished.
+
+--- Evaluation ---
+New Model MSE: 1.146119e-06
+New Model MAE: 6.380801e-04
+Comparing results...
+Comparison written to comparison_output.txt
+Script starting...
+numpy imported
+pandas imported
+tensorflow imported
+Loading data...
+Data loaded. Shape: (400, 5), (400, 1000)
+Data processed
+
+--- Training Model with Monotonic Loss ---
+Training finished.
+
+--- Evaluation ---
+New Model MSE: 4.341847e-07
+New Model MAE: 3.739198e-04
+Comparing results...
+Comparison written to comparison_output.txt
+
+--- Visualization ---
+Visualization saved to monotonic_predictions.png
+Script starting...
+numpy imported
+pandas imported
+tensorflow imported
+Loading data...
+Data loaded. Shape: (400, 5), (400, 1000)
+Data processed
+
+--- Training Model with Monotonic Loss ---
+Training finished.
+
+--- Evaluation ---
+New Model MSE: 3.983660e-07
+New Model MAE: 3.622031e-04
+Comparing results...
+Comparison written to comparison_output.txt
+
+--- Visualization ---
+Visualization saved to monotonic_predictions.png
+Script starting...
+Loading data...
+Data loaded. Shape: (400, 5), (400, 1000)
+Data processed
+
+--- Training Model with Monotonic Loss ---
+Training finished.
+
+--- Evaluation ---
+New Model MSE: 4.407589e-07
+New Model MAE: 3.779503e-04
+Comparing results...
+Comparison written to comparison_output.txt
+
+--- Visualization ---
+Visualization saved to monotonic_predictions.png

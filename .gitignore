@@ -1,0 +1,48 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# ===== 虚拟环境 =====
+venv/
+.env
+.conda/
+
+# ===== 数据集 =====
+data/
+dataset/
+datasets/
+
+# ===== 模型权重 =====
+checkpoints/
+weights/
+models/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# ===== 实验结果 =====
+results/
+runs/
+logs/
+
+# ===== 大数据文件 =====
+*.csv
+*.xlsx
+*.mat
+*.h5
+*.npz
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+.vscode/
+.idea/
+original-code/
+
+*.log
